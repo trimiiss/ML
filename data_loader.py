@@ -235,4 +235,4 @@ if __name__ == "__main__":
     print(f"Mask  batch : {masks.shape}  dtype={masks.dtype}")
     print(f"Image range : [{imgs.min():.3f}, {imgs.max():.3f}]")
     print(f"Mask  unique: {masks.unique()}")
-    print("data_loader.py — OK ✓")
+    print("data_loader.py - OK")
